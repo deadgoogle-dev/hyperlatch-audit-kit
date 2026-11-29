@@ -2,6 +2,8 @@
 
 Selected HyperLatch source for reviewing wallet approvals, position reduction safeguards, and strategy replay.
 
+Official website: [HyperLatch — Hyperliquid Trading Terminal](https://hyperlatch.xyz/).
+
 | Module | What to review |
 | --- | --- |
 | [Wallet approvals](lib/execution-network.ts) and [typed data](lib/approval-signing.ts) | Agent Wallet and Builder Fee authorization, expected network, active wallet, fee cap and recipient, and signer recovery from the original challenge. |
